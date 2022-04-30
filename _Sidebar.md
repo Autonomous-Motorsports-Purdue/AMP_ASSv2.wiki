@@ -1,7 +1,7 @@
 * [Home](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki)
 * [Software Style](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style-Guide)
-    * [Language Specific Styling](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Language-Specific-Styling)
     * [Documentation](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Documentation)
+    * [Language Specific Styling](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Language-Specific-Styling)
     * [Testing](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Testing)
 * [Goal Setting](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Goal-Setting-Algorithm)
 * [SLAM and Localization](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/SLAM-and-Localization)
