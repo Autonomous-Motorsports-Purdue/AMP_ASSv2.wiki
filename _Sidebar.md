@@ -1,5 +1,5 @@
 * [Home](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki)
-* [Software Style](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style-Guide)
+* [Software Style](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style)
     * [Documentation](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Documentation)
     * [Language Specific Styling](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Language-Specific-Styling)
     * [Testing](https://github.com/Autonomous-Motorsports-Purdue/AMP_ASSv2/wiki/Software-Style:-Testing)
